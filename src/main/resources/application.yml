@@ -19,3 +19,17 @@ management:
       show-details: always
       probes:
         enabled: true
+
+logging:
+  level:
+    # Eureka Server internal logs
+    com.netflix.eureka: DEBUG
+    com.netflix.discovery: DEBUG
+
+    # Spring Cloud Eureka server logs
+    org.springframework.cloud.netflix.eureka: DEBUG
+
+    # HTTP and Web logs to track incoming requests from clients
+    org.springframework.web: DEBUG
+    org.springframework.http: DEBUG
+
