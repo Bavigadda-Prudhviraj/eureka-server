@@ -19,7 +19,12 @@ management:
       show-details: always
       probes:
         enabled: true
-
+  info:
+    env:
+      enabled: true
+  metrics:
+    tags:
+      application: ${spring.application.name}
 logging:
   level:
     # Eureka Server internal logs
